@@ -37,7 +37,7 @@ class Program
 
         else
         {
-            Console.WriteLine("Invalid opeator");
+            Console.WriteLine("Invalid operator");
         }
         
     }
